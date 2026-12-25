@@ -1,0 +1,95 @@
+Lean 4.36.0 | -j2 -DwarningAsError=true | isolated build
+Module Exit Seconds
+ActualArm 0 10.94
+Admission 0 8.2
+Admit 0 12.64
+AnchorSample 0 9.33
+Anchors 0 13.42
+Arms 0 8.03
+Audit 0 9.95
+BandLayout 0 12.11
+BatchedR6 0 12.84
+BindingAnchor 0 12.12
+BindingBound 0 9.77
+Bits 0 9.16
+BitsFixed 0 18.38
+Bounds 0 10.67
+BudgetSim 0 13.12
+ByKey 0 14.3
+ByKeyReplay 0 15.12
+ByLabel 0 10.8
+Clean 0 8.38
+Coins 0 13.48
+Communication 0 9.34
+ConcreteArms 0 9.48
+CoupledBinding 0 10.34
+EndToEnd 0 9.64
+Events 0 12.39
+Executable 0 9.84
+Execution 0 11.17
+Experiment 0 11.77
+FiberLayout 0 9.8
+FiberSize 0 8.97
+Forest 0 9.5
+ForestPrefix 0 13.12
+ForestRegular 0 11.78
+Frozen 0 9.83
+Hyper 0 7.66
+Instance 0 10.25
+JointRoots 0 13.41
+KernelDraw 0 13.08
+LeafBytes 0 13.45
+Ledger 0 7.92
+LedgerCount 0 12.36
+Marginal 0 8.98
+MaskReplay 0 12.89
+Mass 0 8.88
+Meter 0 13.7
+Native 0 10.28
+NativePrefix 0 10.89
+NativeTrace 0 14.11
+NativeWire 0 12.45
+OraclePrefix 0 13.0
+Pair 0 14.94
+PairPlan 0 12.23
+PlanCost 0 12.75
+Point 0 8.66
+PrePlan 0 13.7
+PrefixAddress 0 13.34
+PrefixMachine 0 12.67
+R6Execution 0 9.02
+RS 0 11.22
+RSFresh 0 11.16
+RawCharge 0 12.86
+Readback 0 11.98
+Record 0 8.33
+Registration 0 7.58
+Reorder 0 12.09
+Replay 0 9.14
+Retain 0 8.56
+SameLeaves 0 13.89
+SelectLabels 0 8.39
+Site 0 12.77
+SnapshotBound 0 9.19
+SnapshotPath 0 9.47
+SnapshotSim 0 13.09
+Square 0 10.48
+Stages 0 8.27
+StdBytes 0 14.31
+StdCoverage 0 10.39
+StdForest 0 11.88
+StdOrder 0 36.75
+StdProgram 0 15.55
+StdRun 0 13.23
+StdSlices 0 9.53
+StdSlots 0 14.19
+Swap 0 13.0
+UniformArm 0 10.41
+
+LEAN_NUM_THREADS=1 leanchecker -v EndToEnd
+replaying EndToEnd
+exit 0
+
+LEAN_NUM_THREADS=1 leanchecker -v R6Execution
+replaying R6Execution
+exit 0

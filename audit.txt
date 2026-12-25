@@ -1,0 +1,120 @@
+'R6.R3.Standard.prefixOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.paidPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.accepts_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.replayCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.prefixCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.snapshotInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.bindingInequality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.babySnapshot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.babyBinding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.koalaSnapshot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Standard.koalaBinding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.byKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.exactKeyMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.singleCharged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.pairWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.paidPaired_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.planRawLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.pairLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.budgetReads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.simCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Protocol.simPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.Machine.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.PrefixPlan.coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.StdTree.forestPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.StdTree.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.coinsArm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.actualKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.directory_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.snapRead_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.nativeAnchor_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.leafPack_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R6.R3.buildRun_wrapMeter' depends on axioms: [propext, Quot.sound]
+'R6.R3.VerifyTree.synchronized' depends on axioms: [propext, Quot.sound]
+MODULE ActualArm 5
+MODULE Admission 45
+MODULE Admit 10
+MODULE AnchorSample 72
+MODULE Anchors 33
+MODULE Arms 130
+MODULE BandLayout 25
+MODULE BatchedR6 14
+MODULE BindingAnchor 15
+MODULE BindingBound 9
+MODULE Bits 6
+MODULE BitsFixed 8
+MODULE Bounds 38
+MODULE BudgetSim 28
+MODULE ByKey 21
+MODULE ByKeyReplay 7
+MODULE ByLabel 34
+MODULE Clean 28
+MODULE Coins 6
+MODULE Communication 35
+MODULE ConcreteArms 48
+MODULE CoupledBinding 163
+MODULE EndToEnd 14
+MODULE Events 3
+MODULE Executable 16
+MODULE Execution 113
+MODULE Experiment 60
+MODULE FiberLayout 19
+MODULE FiberSize 45
+MODULE Forest 49
+MODULE ForestPrefix 42
+MODULE ForestRegular 1
+MODULE Frozen 43
+MODULE Hyper 4
+MODULE Instance 45
+MODULE JointRoots 14
+MODULE KernelDraw 3
+MODULE LeafBytes 34
+MODULE Ledger 147
+MODULE LedgerCount 19
+MODULE Marginal 6
+MODULE MaskReplay 15
+MODULE Mass 13
+MODULE Meter 183
+MODULE Native 25
+MODULE NativePrefix 39
+MODULE NativeTrace 81
+MODULE NativeWire 15
+MODULE OraclePrefix 71
+MODULE Pair 12
+MODULE PairPlan 21
+MODULE PlanCost 24
+MODULE Point 19
+MODULE PrePlan 43
+MODULE PrefixAddress 82
+MODULE PrefixMachine 185
+MODULE R6Execution 2
+MODULE RS 5
+MODULE RSFresh 21
+MODULE RawCharge 8
+MODULE Readback 44
+MODULE Record 6
+MODULE Registration 12
+MODULE Reorder 6
+MODULE Replay 23
+MODULE Retain 16
+MODULE SameLeaves 17
+MODULE SelectLabels 3
+MODULE Site 47
+MODULE SnapshotBound 6
+MODULE SnapshotPath 47
+MODULE SnapshotSim 3
+MODULE Square 6
+MODULE Stages 7
+MODULE StdBytes 73
+MODULE StdCoverage 21
+MODULE StdForest 17
+MODULE StdOrder 16
+MODULE StdProgram 49
+MODULE StdRun 22
+MODULE StdSlices 20
+MODULE StdSlots 106
+MODULE Swap 13
+MODULE UniformArm 18
+AUDITED 84 modules 2919 constants

@@ -1,0 +1,15 @@
+name = "BatchedR6"
+version = "1.1.0"
+defaultTargets = ["BatchedR6"]
+
+[leanOptions]
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "BatchedR6"
+roots = ["ActualArm", "Admission", "Admit", "AnchorSample", "Anchors", "Arms", "BandLayout", "BatchedR6", "BindingAnchor", "BindingBound", "Bits", "BitsFixed", "Bounds", "BudgetSim", "ByKey", "ByKeyReplay", "ByLabel", "Clean", "Coins", "Communication", "ConcreteArms", "CoupledBinding", "EndToEnd", "Events", "Executable", "Execution", "Experiment", "FiberLayout", "FiberSize", "Forest", "ForestPrefix", "ForestRegular", "Frozen", "Hyper", "Instance", "JointRoots", "KernelDraw", "LeafBytes", "Ledger", "LedgerCount", "Marginal", "MaskReplay", "Mass", "Meter", "Native", "NativePrefix", "NativeTrace", "NativeWire", "OraclePrefix", "Pair", "PairPlan", "PlanCost", "Point", "PrePlan", "PrefixAddress", "PrefixMachine", "R6Execution", "RS", "RSFresh", "RawCharge", "Readback", "Record", "Registration", "Reorder", "Replay", "Retain", "SameLeaves", "SelectLabels", "Site", "SnapshotBound", "SnapshotPath", "SnapshotSim", "Square", "Stages", "StdBytes", "StdCoverage", "StdForest", "StdOrder", "StdProgram", "StdRun", "StdSlices", "StdSlots", "Swap", "UniformArm"]
